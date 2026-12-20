@@ -14,7 +14,7 @@
       "placing_pts": 44,
       "tournament_win_pts": 16,
       "advancement_pts": 28,
-      "participation_pct": 13.5
+      "participation_pct": 13.4
     },
     {
       "player": "Martin Devenport",
@@ -46,7 +46,7 @@
       "placing_pts": 400,
       "tournament_win_pts": 240,
       "advancement_pts": 160,
-      "participation_pct": 64.8
+      "participation_pct": 64.5
     },
     {
       "player": "Eden Windish",
@@ -68,13 +68,13 @@
       "player": "Zahi Deek",
       "total_points": 440,
       "wins": 278,
-      "losses": 337,
-      "total_matches": 615,
-      "win_pct": 45.2,
-      "tournaments": 244,
+      "losses": 339,
+      "total_matches": 617,
+      "win_pct": 45.1,
+      "tournaments": 245,
       "ppt": 1.8,
       "placed_count": 69,
-      "placed_pct": 28.3,
+      "placed_pct": 28.2,
       "placing_pts": 162,
       "tournament_win_pts": 48,
       "advancement_pts": 114,
@@ -82,19 +82,19 @@
     },
     {
       "player": "Stuart Thomson",
-      "total_points": 1331,
-      "wins": 697,
-      "losses": 377,
-      "total_matches": 1074,
-      "win_pct": 64.9,
-      "tournaments": 396,
+      "total_points": 1339,
+      "wins": 701,
+      "losses": 378,
+      "total_matches": 1079,
+      "win_pct": 65,
+      "tournaments": 398,
       "ppt": 3.36,
-      "placed_count": 216,
+      "placed_count": 217,
       "placed_pct": 54.5,
-      "placing_pts": 634,
-      "tournament_win_pts": 404,
+      "placing_pts": 638,
+      "tournament_win_pts": 408,
       "advancement_pts": 230,
-      "participation_pct": 90.6
+      "participation_pct": 90.7
     },
     {
       "player": "Robert Lessard",
@@ -110,39 +110,39 @@
       "placing_pts": 52,
       "tournament_win_pts": 16,
       "advancement_pts": 36,
-      "participation_pct": 13.5
+      "participation_pct": 13.4
     },
     {
       "player": "Scott Douglas",
-      "total_points": 1020,
-      "wins": 572,
-      "losses": 503,
-      "total_matches": 1075,
+      "total_points": 1026,
+      "wins": 576,
+      "losses": 506,
+      "total_matches": 1082,
       "win_pct": 53.2,
-      "tournaments": 416,
+      "tournaments": 418,
       "ppt": 2.45,
-      "placed_count": 174,
-      "placed_pct": 41.8,
-      "placing_pts": 448,
+      "placed_count": 175,
+      "placed_pct": 41.9,
+      "placing_pts": 450,
       "tournament_win_pts": 200,
-      "advancement_pts": 248,
+      "advancement_pts": 250,
       "participation_pct": 95.2
     },
     {
       "player": "Alex Sakran",
-      "total_points": 753,
-      "wins": 437,
-      "losses": 364,
-      "total_matches": 801,
-      "win_pct": 54.6,
-      "tournaments": 306,
+      "total_points": 758,
+      "wins": 440,
+      "losses": 367,
+      "total_matches": 807,
+      "win_pct": 54.5,
+      "tournaments": 308,
       "ppt": 2.46,
-      "placed_count": 119,
-      "placed_pct": 38.9,
-      "placing_pts": 316,
+      "placed_count": 120,
+      "placed_pct": 39,
+      "placing_pts": 318,
       "tournament_win_pts": 156,
-      "advancement_pts": 160,
-      "participation_pct": 70
+      "advancement_pts": 162,
+      "participation_pct": 70.2
     },
     {
       "player": "Bruce Farquhar",
@@ -174,7 +174,7 @@
       "placing_pts": 68,
       "tournament_win_pts": 24,
       "advancement_pts": 44,
-      "participation_pct": 24.3
+      "participation_pct": 24.1
     },
     {
       "player": "Dave Gordon",
@@ -190,7 +190,7 @@
       "placing_pts": 32,
       "tournament_win_pts": 8,
       "advancement_pts": 24,
-      "participation_pct": 13.3
+      "participation_pct": 13.2
     },
     {
       "player": "Dave Kozac",
@@ -210,19 +210,19 @@
     },
     {
       "player": "Robert Loveless",
-      "total_points": 779,
-      "wins": 445,
-      "losses": 314,
-      "total_matches": 759,
-      "win_pct": 58.6,
-      "tournaments": 287,
-      "ppt": 2.71,
+      "total_points": 780,
+      "wins": 446,
+      "losses": 317,
+      "total_matches": 763,
+      "win_pct": 58.5,
+      "tournaments": 289,
+      "ppt": 2.7,
       "placed_count": 120,
-      "placed_pct": 41.8,
+      "placed_pct": 41.5,
       "placing_pts": 334,
       "tournament_win_pts": 188,
       "advancement_pts": 146,
-      "participation_pct": 65.7
+      "participation_pct": 65.8
     },
     {
       "player": "Les Bunning",
@@ -254,7 +254,7 @@
       "placing_pts": 28,
       "tournament_win_pts": 16,
       "advancement_pts": 12,
-      "participation_pct": 11.7
+      "participation_pct": 11.6
     },
     {
       "player": "Paul Stebbing",
@@ -270,7 +270,7 @@
       "placing_pts": 54,
       "tournament_win_pts": 20,
       "advancement_pts": 34,
-      "participation_pct": 14.2
+      "participation_pct": 14.1
     },
     {
       "player": "Adam Stebbing",
@@ -350,7 +350,7 @@
       "placing_pts": 130,
       "tournament_win_pts": 80,
       "advancement_pts": 50,
-      "participation_pct": 32
+      "participation_pct": 31.9
     },
     {
       "player": "John Majic",
@@ -382,7 +382,7 @@
       "placing_pts": 8,
       "tournament_win_pts": 4,
       "advancement_pts": 4,
-      "participation_pct": 9.2
+      "participation_pct": 9.1
     },
     {
       "player": "Sami Ghawi",
@@ -574,7 +574,7 @@
       "placing_pts": 88,
       "tournament_win_pts": 52,
       "advancement_pts": 36,
-      "participation_pct": 22.9
+      "participation_pct": 22.8
     },
     {
       "player": "Andrew Campion",
@@ -594,15 +594,15 @@
     },
     {
       "player": "Richard Waterhouse",
-      "total_points": 264,
-      "wins": 174,
-      "losses": 310,
-      "total_matches": 484,
+      "total_points": 265,
+      "wins": 175,
+      "losses": 311,
+      "total_matches": 486,
       "win_pct": 36,
-      "tournaments": 207,
-      "ppt": 1.28,
+      "tournaments": 208,
+      "ppt": 1.27,
       "placed_count": 35,
-      "placed_pct": 16.9,
+      "placed_pct": 16.8,
       "placing_pts": 90,
       "tournament_win_pts": 40,
       "advancement_pts": 50,
@@ -738,19 +738,19 @@
     },
     {
       "player": "Tom Leesnurm",
-      "total_points": 135,
-      "wins": 87,
-      "losses": 207,
-      "total_matches": 294,
-      "win_pct": 29.6,
-      "tournaments": 126,
+      "total_points": 136,
+      "wins": 88,
+      "losses": 208,
+      "total_matches": 296,
+      "win_pct": 29.7,
+      "tournaments": 127,
       "ppt": 1.07,
       "placed_count": 22,
-      "placed_pct": 17.5,
+      "placed_pct": 17.3,
       "placing_pts": 48,
       "tournament_win_pts": 8,
       "advancement_pts": 40,
-      "participation_pct": 28.8
+      "participation_pct": 28.9
     },
     {
       "player": "Aaron Tikuisis",
@@ -798,7 +798,7 @@
       "placing_pts": 50,
       "tournament_win_pts": 20,
       "advancement_pts": 30,
-      "participation_pct": 8.5
+      "participation_pct": 8.4
     },
     {
       "player": "Billy Wammes",
@@ -846,7 +846,7 @@
       "placing_pts": 6,
       "tournament_win_pts": 0,
       "advancement_pts": 6,
-      "participation_pct": 5.3
+      "participation_pct": 5.2
     },
     {
       "player": "Andrew Stewart",
@@ -900,49 +900,49 @@
       "player": "Marc Beauregard",
       "total_points": 88,
       "wins": 62,
-      "losses": 209,
-      "total_matches": 271,
-      "win_pct": 22.9,
-      "tournaments": 123,
-      "ppt": 0.72,
+      "losses": 213,
+      "total_matches": 275,
+      "win_pct": 22.5,
+      "tournaments": 125,
+      "ppt": 0.7,
       "placed_count": 13,
-      "placed_pct": 10.6,
+      "placed_pct": 10.4,
       "placing_pts": 26,
       "tournament_win_pts": 0,
       "advancement_pts": 26,
-      "participation_pct": 28.1
+      "participation_pct": 28.5
     },
     {
       "player": "Orad Reshef",
-      "total_points": 252,
-      "wins": 136,
-      "losses": 106,
-      "total_matches": 242,
-      "win_pct": 56.2,
-      "tournaments": 90,
-      "ppt": 2.8,
-      "placed_count": 45,
-      "placed_pct": 50,
-      "placing_pts": 116,
+      "total_points": 256,
+      "wins": 138,
+      "losses": 107,
+      "total_matches": 245,
+      "win_pct": 56.3,
+      "tournaments": 91,
+      "ppt": 2.81,
+      "placed_count": 46,
+      "placed_pct": 50.5,
+      "placing_pts": 118,
       "tournament_win_pts": 52,
-      "advancement_pts": 64,
-      "participation_pct": 20.6
+      "advancement_pts": 66,
+      "participation_pct": 20.7
     },
     {
       "player": "Mats Lindhe",
-      "total_points": 269,
-      "wins": 165,
-      "losses": 174,
-      "total_matches": 339,
-      "win_pct": 48.7,
-      "tournaments": 133,
-      "ppt": 2.02,
-      "placed_count": 40,
-      "placed_pct": 30.1,
-      "placing_pts": 104,
-      "tournament_win_pts": 48,
+      "total_points": 276,
+      "wins": 168,
+      "losses": 176,
+      "total_matches": 344,
+      "win_pct": 48.8,
+      "tournaments": 135,
+      "ppt": 2.04,
+      "placed_count": 41,
+      "placed_pct": 30.4,
+      "placing_pts": 108,
+      "tournament_win_pts": 52,
       "advancement_pts": 56,
-      "participation_pct": 30.4
+      "participation_pct": 30.8
     },
     {
       "player": "Saba Ghawi",
@@ -1423,9 +1423,25 @@
       "tournament_win_pts": 0,
       "advancement_pts": 0,
       "participation_pct": 0.2
+    },
+    {
+      "player": "Manny Olszynko",
+      "total_points": 5,
+      "wins": 3,
+      "losses": 1,
+      "total_matches": 4,
+      "win_pct": 75,
+      "tournaments": 1,
+      "ppt": 5,
+      "placed_count": 1,
+      "placed_pct": 100,
+      "placing_pts": 2,
+      "tournament_win_pts": 0,
+      "advancement_pts": 2,
+      "participation_pct": 0.2
     }
   ],
-  "total_tournaments": 437,
+  "total_tournaments": 439,
   "attendance": {
     "2017-03-22": 6,
     "2017-03-29": 9,
@@ -1863,7 +1879,9 @@
     "2026-11-18": 7,
     "2026-11-25": 7,
     "2025-11-25": 1,
-    "2026-12-02": 9
+    "2026-12-02": 9,
+    "2026-12-09": 9,
+    "2026-12-16": 8
   },
   "cumulative": {
     "Rick Wedge": [
@@ -2115,7 +2133,7 @@
       },
       {
         "year": "2026",
-        "cumulative": 1331
+        "cumulative": 1339
       }
     ],
     "Robert Lessard": [
@@ -2199,7 +2217,7 @@
       },
       {
         "year": "2026",
-        "cumulative": 1020
+        "cumulative": 1026
       }
     ],
     "Alex Sakran": [
@@ -2241,7 +2259,7 @@
       },
       {
         "year": "2026",
-        "cumulative": 753
+        "cumulative": 758
       }
     ],
     "Bruce Farquhar": [
@@ -2451,7 +2469,7 @@
       },
       {
         "year": "2026",
-        "cumulative": 779
+        "cumulative": 780
       }
     ],
     "Les Bunning": [
@@ -3459,7 +3477,7 @@
       },
       {
         "year": "2026",
-        "cumulative": 264
+        "cumulative": 265
       }
     ],
     "Ayoub Ayoub": [
@@ -3837,7 +3855,7 @@
       },
       {
         "year": "2026",
-        "cumulative": 135
+        "cumulative": 136
       }
     ],
     "Aaron Tikuisis": [
@@ -4299,7 +4317,7 @@
       },
       {
         "year": "2026",
-        "cumulative": 252
+        "cumulative": 256
       }
     ],
     "Mats Lindhe": [
@@ -4341,7 +4359,7 @@
       },
       {
         "year": "2026",
-        "cumulative": 269
+        "cumulative": 276
       }
     ],
     "Saba Ghawi": [
@@ -5603,6 +5621,48 @@
         "year": "2026",
         "cumulative": 1
       }
+    ],
+    "Manny Olszynko": [
+      {
+        "year": "2017",
+        "cumulative": 0
+      },
+      {
+        "year": "2018",
+        "cumulative": 0
+      },
+      {
+        "year": "2019",
+        "cumulative": 0
+      },
+      {
+        "year": "2020",
+        "cumulative": 0
+      },
+      {
+        "year": "2021",
+        "cumulative": 0
+      },
+      {
+        "year": "2022",
+        "cumulative": 0
+      },
+      {
+        "year": "2023",
+        "cumulative": 0
+      },
+      {
+        "year": "2024",
+        "cumulative": 0
+      },
+      {
+        "year": "2025",
+        "cumulative": 0
+      },
+      {
+        "year": "2026",
+        "cumulative": 5
+      }
     ]
   },
   "yearly_performance": {
@@ -6208,16 +6268,16 @@
       },
       {
         "year": "2026",
-        "tournaments": 37,
+        "tournaments": 38,
         "wins": 45,
-        "losses": 52,
+        "losses": 54,
         "points": 75,
         "placing_pts": 30,
         "placed_count": 12,
         "tournament_win_pts": 12,
         "advancement_pts": 18,
-        "ppt": 2.03,
-        "win_pct": 46.4
+        "ppt": 1.97,
+        "win_pct": 45.5
       }
     ],
     "Stuart Thomson": [
@@ -6340,16 +6400,16 @@
       },
       {
         "year": "2026",
-        "tournaments": 43,
-        "wins": 83,
-        "losses": 36,
-        "points": 165,
-        "placing_pts": 82,
-        "placed_count": 27,
-        "tournament_win_pts": 56,
+        "tournaments": 45,
+        "wins": 87,
+        "losses": 37,
+        "points": 173,
+        "placing_pts": 86,
+        "placed_count": 28,
+        "tournament_win_pts": 60,
         "advancement_pts": 26,
         "ppt": 3.84,
-        "win_pct": 69.7
+        "win_pct": 70.2
       }
     ],
     "Robert Lessard": [
@@ -6592,16 +6652,16 @@
       },
       {
         "year": "2026",
-        "tournaments": 43,
-        "wins": 51,
-        "losses": 56,
-        "points": 87,
-        "placing_pts": 36,
-        "placed_count": 13,
+        "tournaments": 45,
+        "wins": 55,
+        "losses": 59,
+        "points": 93,
+        "placing_pts": 38,
+        "placed_count": 14,
         "tournament_win_pts": 20,
-        "advancement_pts": 16,
-        "ppt": 2.02,
-        "win_pct": 47.7
+        "advancement_pts": 18,
+        "ppt": 2.07,
+        "win_pct": 48.2
       }
     ],
     "Alex Sakran": [
@@ -6724,16 +6784,16 @@
       },
       {
         "year": "2026",
-        "tournaments": 37,
-        "wins": 67,
-        "losses": 38,
-        "points": 117,
-        "placing_pts": 50,
-        "placed_count": 19,
+        "tournaments": 39,
+        "wins": 70,
+        "losses": 41,
+        "points": 122,
+        "placing_pts": 52,
+        "placed_count": 20,
         "tournament_win_pts": 24,
-        "advancement_pts": 26,
-        "ppt": 3.16,
-        "win_pct": 63.8
+        "advancement_pts": 28,
+        "ppt": 3.13,
+        "win_pct": 63.1
       }
     ],
     "Bruce Farquhar": [
@@ -7340,16 +7400,16 @@
       },
       {
         "year": "2026",
-        "tournaments": 31,
-        "wins": 57,
-        "losses": 28,
-        "points": 101,
+        "tournaments": 33,
+        "wins": 58,
+        "losses": 31,
+        "points": 102,
         "placing_pts": 44,
         "placed_count": 14,
         "tournament_win_pts": 32,
         "advancement_pts": 12,
-        "ppt": 3.26,
-        "win_pct": 67.1
+        "ppt": 3.09,
+        "win_pct": 65.2
       }
     ],
     "Les Bunning": [
@@ -10180,16 +10240,16 @@
       },
       {
         "year": "2026",
-        "tournaments": 30,
-        "wins": 29,
-        "losses": 43,
-        "points": 43,
+        "tournaments": 31,
+        "wins": 30,
+        "losses": 44,
+        "points": 44,
         "placing_pts": 14,
         "placed_count": 5,
         "tournament_win_pts": 8,
         "advancement_pts": 6,
-        "ppt": 1.43,
-        "win_pct": 40.3
+        "ppt": 1.42,
+        "win_pct": 40.5
       }
     ],
     "Ayoub Ayoub": [
@@ -11212,16 +11272,16 @@
       },
       {
         "year": "2026",
-        "tournaments": 26,
-        "wins": 24,
-        "losses": 40,
-        "points": 36,
+        "tournaments": 27,
+        "wins": 25,
+        "losses": 41,
+        "points": 37,
         "placing_pts": 12,
         "placed_count": 5,
         "tournament_win_pts": 4,
         "advancement_pts": 8,
-        "ppt": 1.38,
-        "win_pct": 37.5
+        "ppt": 1.37,
+        "win_pct": 37.9
       }
     ],
     "Aaron Tikuisis": [
@@ -12376,16 +12436,16 @@
       },
       {
         "year": "2026",
-        "tournaments": 42,
+        "tournaments": 44,
         "wins": 26,
-        "losses": 70,
+        "losses": 74,
         "points": 36,
         "placing_pts": 10,
         "placed_count": 5,
         "tournament_win_pts": 0,
         "advancement_pts": 10,
-        "ppt": 0.86,
-        "win_pct": 27.1
+        "ppt": 0.82,
+        "win_pct": 26
       }
     ],
     "Orad Reshef": [
@@ -12496,16 +12556,16 @@
       },
       {
         "year": "2026",
-        "tournaments": 23,
-        "wins": 34,
-        "losses": 30,
-        "points": 60,
-        "placing_pts": 26,
-        "placed_count": 12,
+        "tournaments": 24,
+        "wins": 36,
+        "losses": 31,
+        "points": 64,
+        "placing_pts": 28,
+        "placed_count": 13,
         "tournament_win_pts": 4,
-        "advancement_pts": 22,
-        "ppt": 2.61,
-        "win_pct": 53.1
+        "advancement_pts": 24,
+        "ppt": 2.67,
+        "win_pct": 53.7
       }
     ],
     "Mats Lindhe": [
@@ -12616,16 +12676,16 @@
       },
       {
         "year": "2026",
-        "tournaments": 36,
-        "wins": 34,
-        "losses": 50,
-        "points": 56,
-        "placing_pts": 22,
-        "placed_count": 9,
-        "tournament_win_pts": 8,
+        "tournaments": 38,
+        "wins": 37,
+        "losses": 52,
+        "points": 63,
+        "placing_pts": 26,
+        "placed_count": 10,
+        "tournament_win_pts": 12,
         "advancement_pts": 14,
-        "ppt": 1.56,
-        "win_pct": 40.5
+        "ppt": 1.66,
+        "win_pct": 41.6
       }
     ],
     "Saba Ghawi": [
@@ -16059,6 +16119,120 @@
         "ppt": 1,
         "win_pct": 50
       }
+    ],
+    "Manny Olszynko": [
+      {
+        "year": "2017",
+        "tournaments": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0,
+        "placing_pts": 0,
+        "placed_count": 0,
+        "ppt": 0,
+        "win_pct": 0
+      },
+      {
+        "year": "2018",
+        "tournaments": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0,
+        "placing_pts": 0,
+        "placed_count": 0,
+        "ppt": 0,
+        "win_pct": 0
+      },
+      {
+        "year": "2019",
+        "tournaments": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0,
+        "placing_pts": 0,
+        "placed_count": 0,
+        "ppt": 0,
+        "win_pct": 0
+      },
+      {
+        "year": "2020",
+        "tournaments": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0,
+        "placing_pts": 0,
+        "placed_count": 0,
+        "ppt": 0,
+        "win_pct": 0
+      },
+      {
+        "year": "2021",
+        "tournaments": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0,
+        "placing_pts": 0,
+        "placed_count": 0,
+        "ppt": 0,
+        "win_pct": 0
+      },
+      {
+        "year": "2022",
+        "tournaments": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0,
+        "placing_pts": 0,
+        "placed_count": 0,
+        "ppt": 0,
+        "win_pct": 0
+      },
+      {
+        "year": "2023",
+        "tournaments": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0,
+        "placing_pts": 0,
+        "placed_count": 0,
+        "ppt": 0,
+        "win_pct": 0
+      },
+      {
+        "year": "2024",
+        "tournaments": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0,
+        "placing_pts": 0,
+        "placed_count": 0,
+        "ppt": 0,
+        "win_pct": 0
+      },
+      {
+        "year": "2025",
+        "tournaments": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0,
+        "placing_pts": 0,
+        "placed_count": 0,
+        "ppt": 0,
+        "win_pct": 0
+      },
+      {
+        "year": "2026",
+        "tournaments": 1,
+        "wins": 3,
+        "losses": 1,
+        "points": 5,
+        "placing_pts": 2,
+        "placed_count": 1,
+        "tournament_win_pts": 0,
+        "advancement_pts": 2,
+        "ppt": 5,
+        "win_pct": 75
+      }
     ]
   },
   "years": [
@@ -16083,7 +16257,7 @@
     "2023": 21,
     "2024": 25,
     "2025": 32,
-    "2026": 30
+    "2026": 31
   },
   "tournament_history": {
     "Rick Wedge": [
@@ -19682,6 +19856,12 @@
         "wins": 2,
         "losses": 1,
         "placing": 2
+      },
+      {
+        "date": "2026-12-09",
+        "wins": 0,
+        "losses": 2,
+        "placing": 0
       }
     ],
     "Stuart Thomson": [
@@ -22057,6 +22237,18 @@
       },
       {
         "date": "2026-12-02",
+        "wins": 1,
+        "losses": 1,
+        "placing": 0
+      },
+      {
+        "date": "2026-12-09",
+        "wins": 3,
+        "losses": 0,
+        "placing": 4
+      },
+      {
+        "date": "2026-12-16",
         "wins": 1,
         "losses": 1,
         "placing": 0
@@ -24914,6 +25106,18 @@
         "wins": 0,
         "losses": 2,
         "placing": 0
+      },
+      {
+        "date": "2026-12-09",
+        "wins": 3,
+        "losses": 1,
+        "placing": 2
+      },
+      {
+        "date": "2026-12-16",
+        "wins": 1,
+        "losses": 2,
+        "placing": 0
       }
     ],
     "Alex Sakran": [
@@ -26749,6 +26953,18 @@
       },
       {
         "date": "2026-12-02",
+        "wins": 2,
+        "losses": 1,
+        "placing": 2
+      },
+      {
+        "date": "2026-12-09",
+        "wins": 1,
+        "losses": 2,
+        "placing": 0
+      },
+      {
+        "date": "2026-12-16",
         "wins": 2,
         "losses": 1,
         "placing": 2
@@ -29671,6 +29887,18 @@
         "date": "2026-12-02",
         "wins": 1,
         "losses": 1,
+        "placing": 0
+      },
+      {
+        "date": "2026-12-09",
+        "wins": 1,
+        "losses": 1,
+        "placing": 0
+      },
+      {
+        "date": "2026-12-16",
+        "wins": 0,
+        "losses": 2,
         "placing": 0
       }
     ],
@@ -34802,6 +35030,12 @@
         "wins": 0,
         "losses": 2,
         "placing": 0
+      },
+      {
+        "date": "2026-12-16",
+        "wins": 1,
+        "losses": 1,
+        "placing": 0
       }
     ],
     "Ayoub Ayoub": [
@@ -35623,6 +35857,12 @@
         "date": "2026-12-02",
         "wins": 2,
         "losses": 2,
+        "placing": 0
+      },
+      {
+        "date": "2026-12-09",
+        "wins": 1,
+        "losses": 1,
         "placing": 0
       }
     ],
@@ -37378,6 +37618,18 @@
         "wins": 0,
         "losses": 2,
         "placing": 0
+      },
+      {
+        "date": "2026-12-09",
+        "wins": 0,
+        "losses": 2,
+        "placing": 0
+      },
+      {
+        "date": "2026-12-16",
+        "wins": 0,
+        "losses": 2,
+        "placing": 0
       }
     ],
     "Orad Reshef": [
@@ -37917,6 +38169,12 @@
       },
       {
         "date": "2026-11-25",
+        "wins": 2,
+        "losses": 1,
+        "placing": 2
+      },
+      {
+        "date": "2026-12-16",
         "wins": 2,
         "losses": 1,
         "placing": 2
@@ -38726,6 +38984,18 @@
         "wins": 0,
         "losses": 2,
         "placing": 0
+      },
+      {
+        "date": "2026-12-09",
+        "wins": 0,
+        "losses": 2,
+        "placing": 0
+      },
+      {
+        "date": "2026-12-16",
+        "wins": 3,
+        "losses": 0,
+        "placing": 4
       }
     ],
     "Saba Ghawi": [
@@ -39243,7 +39513,15 @@
         "losses": 1,
         "placing": 0
       }
+    ],
+    "Manny Olszynko": [
+      {
+        "date": "2026-12-09",
+        "wins": 3,
+        "losses": 1,
+        "placing": 2
+      }
     ]
   },
-  "last_updated": "2026-12-09T17:20:11.161Z"
+  "last_updated": "2026-12-20T23:11:16.730Z"
 }
